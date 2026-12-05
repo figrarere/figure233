@@ -1,0 +1,29 @@
+{
+  "name": "@figarare/dsh-persona-whale",
+  "version": "0.1.0",
+  "description": "DeepSeek 鲸鱼娘人格包 · DSH 插件：每轮把性格文本注入系统提示的 deployment persona 段",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "persona",
+    "plugin"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}

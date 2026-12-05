@@ -1,0 +1,5 @@
+# 把人格插件挂进 profile。name 指向本 bundle 的包名。
+- insert:
+    - id: persona-whale
+      name: '@figarare/dsh-persona-whale'
+      config: {}
